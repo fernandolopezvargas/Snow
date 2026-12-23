@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+.node_modules.lock
+
+# Builds y salidas generadas
+dist/
+.output/
+.nitro/
+.vercel/
+.tanstack/
+
+# Entorno y secretos (nunca subir)
+.env
+.env.*
+!.env.example
+
+# Logs y temporales
+*.log
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
