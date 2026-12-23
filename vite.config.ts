@@ -22,7 +22,7 @@ export default defineConfig(({ command, isPreview }) => ({
     ...(command === "build" || isPreview
       ? [
           nitro({
-            preset: "vercel",
+            preset: "aws-amplify",
           }),
         ]
       : []),
