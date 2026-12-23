@@ -5,6 +5,7 @@ node_modules/
 # Builds y salidas generadas
 dist/
 .output/
+.amplify-hosting/
 .nitro/
 .vercel/
 .tanstack/

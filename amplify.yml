@@ -8,13 +8,9 @@ frontend:
       commands:
         - npm run build
   artifacts:
-    baseDirectory: dist/client
+    baseDirectory: .amplify-hosting
     files:
       - "**/*"
-  customRules:
-    - source: "</^[^.]+$|\\.(?!(css|gif|ico|jpg|jpeg|js|png|txt|svg|woff|woff2|ttf|map|json|webp)$)([^.]+$)/>"
-      target: "/index.html"
-      status: "200"
   cache:
     paths:
       - node_modules/**/*
